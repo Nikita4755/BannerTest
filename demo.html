@@ -1,0 +1,29 @@
+<!DOCTYPE html>
+<html lang="ru">
+<head>
+  <meta charset="utf-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1">
+  <title>Проверка баннера 300x250</title>
+  <style>
+    body { font: 14px/1.5 "Segoe UI", Arial, sans-serif; color: #1c2738;
+           max-width: 640px; margin: 40px auto; padding: 0 16px; }
+    h1 { font-size: 20px; }
+    iframe { width: 300px; max-width: 100%; height: 250px; border: 0;
+             border-radius: 12px; display: block; margin: 16px 0; }
+    code { background: #eef2f7; padding: 2px 5px; border-radius: 4px; }
+  </style>
+</head>
+<body>
+  <h1>Проверка clickTAG и смены слайдов</h1>
+  <p>Баннер ниже открыт с параметром <code>?clickTAG=https://example.com/</code>.
+     Клик по любому месту должен вести на example.com в новой вкладке.</p>
+
+  <iframe id="frame" title="Баннер 300x250"
+          src="index.html?clickTAG=https%3A%2F%2Fexample.com%2F"></iframe>
+
+  <p>Проверка запасной ссылки (без параметра — google.com):</p>
+  <iframe title="Баннер 300x250 (fallback)" src="index.html"></iframe>
+
+  <p>Проверка адаптивности: сузьте окно — баннер уменьшается до 100% ширины контейнера.</p>
+</body>
+</html>

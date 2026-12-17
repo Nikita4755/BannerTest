@@ -1,0 +1,53 @@
+<!DOCTYPE html>
+<html lang="ru">
+<head>
+  <meta charset="utf-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1">
+  <meta name="ad.size" content="width=300,height=250">
+  <title>Баннер 300x250 — Ускорьте ваш бизнес</title>
+  <link rel="stylesheet" href="styles.css">
+</head>
+<body>
+  <main class="ad" id="ad">
+    <!-- Все баннерное поле кликабельно: ссылка подставляется из clickTAG -->
+    <a class="click-area" id="click-area" href="https://google.com"
+       target="_blank" rel="noopener noreferrer"
+       aria-label="Перейти по рекламной ссылке"></a>
+
+    <div class="stage">
+      <!-- Слайд 1 -->
+      <section class="slide slide--one is-active" aria-hidden="false">
+        <span class="glow glow--a" aria-hidden="true"></span>
+        <span class="glow glow--b" aria-hidden="true"></span>
+        <div class="content">
+          <span class="eyebrow">Решения для бизнеса</span>
+          <h1 class="title">Ускорьте<br>ваш бизнес</h1>
+          <p class="subtitle">Надежные решения для роста</p>
+          <span class="chip">+35% к эффективности</span>
+        </div>
+        <div class="bars" aria-hidden="true"><i></i><i></i><i></i><i></i><i></i></div>
+      </section>
+
+      <!-- Слайд 2 -->
+      <section class="slide slide--two" aria-hidden="true">
+        <span class="glow glow--c" aria-hidden="true"></span>
+        <div class="content">
+          <span class="eyebrow eyebrow--green">Попробуйте сейчас</span>
+          <h2 class="title">Попробуйте<br>бесплатно</h2>
+          <p class="subtitle">Без регистрации и карты — просто результат</p>
+          <a class="cta" id="cta" href="https://google.com"
+             target="_blank" rel="noopener noreferrer">
+            Узнать больше<span class="arrow" aria-hidden="true">&rarr;</span>
+          </a>
+        </div>
+      </section>
+    </div>
+
+    <div class="dots" aria-hidden="true">
+      <span class="dot is-active"></span><span class="dot"></span>
+    </div>
+  </main>
+
+  <script src="script.js"></script>
+</body>
+</html>
